@@ -12,6 +12,9 @@ Instead of another timer bar eating up your screen, hand-painted watercolor arcs
 - **4 hand-painted color presets:** Teal, Lime, Pink, and Coral — tuned to stay readable over different terrain and raid clutter.
 - **Click-through & lightweight:** never intercepts mouse input; settings save outside the addon folder so updates won't wipe your layout.
 
+![Preview](settings_preview.gif)
+
+
 ## Setup
 Open Edit Mode via **ESC → Addon Options → Iluu Inspired** (or type `insp` in chat):
 - Drag anywhere on the arcs to position them around your character (or click **CTR** to center horizontally).
